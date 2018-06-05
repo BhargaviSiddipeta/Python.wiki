@@ -11,14 +11,18 @@ Class Id : 34
 ### 1. Division Operator
 
 ## Example 
+
 print 7 / 5
+
 print -7 / 5   
  
 '''
 Output in Python 2.x
+
 1
 -2
 Output in Python 3.x :
+
 1.4
 -1.4
  
@@ -27,7 +31,9 @@ Output in Python 3.x :
 The print function in Python 2.x is replaced by print() function in Python 3.x, to print in Python 3.x an extra pair of parenthesis is required.
 
 ## Example
+
 print 'Hello, Geeks'      # Python 3.x doesn't support
+
 print('Hope You like these facts')
  
 ### 3. Unicode
@@ -35,7 +41,9 @@ print('Hope You like these facts')
 In Python 2, implicit str type is ASCII. But in Python 3.x implicit str type is Unicode.
 
 ## Example
+
 print(type('default string '))
+
 print(type(b'string with b '))
  
 '''
