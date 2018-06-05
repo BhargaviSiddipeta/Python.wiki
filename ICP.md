@@ -8,28 +8,28 @@ Class Id : 34
 
 To get python version
 
-
+![https://github.com/BhargaviSiddipeta/Python/blob/master/ICP/ICP_1/verPNG.PNG]
 
 
 To print name in reverse order
 
 
-https://github.com/BhargaviSiddipeta/Python/blob/master/ICP/ICP_1/name.PNG
+![https://github.com/BhargaviSiddipeta/Python/blob/master/ICP/ICP_1/name.PNG]
 
-https://github.com/BhargaviSiddipeta/Python/blob/master/ICP/ICP_1/nameresult.PNG
+![https://github.com/BhargaviSiddipeta/Python/blob/master/ICP/ICP_1/nameresult.PNG]
 
 
 To get remainder and quotient of user input
 
-https://github.com/BhargaviSiddipeta/Python/blob/master/ICP/ICP_1/num1.PNG
+![https://github.com/BhargaviSiddipeta/Python/blob/master/ICP/ICP_1/num1.PNG]
 
-https://github.com/BhargaviSiddipeta/Python/blob/master/ICP/ICP_1/num2.PNG
+![https://github.com/BhargaviSiddipeta/Python/blob/master/ICP/ICP_1/num2.PNG]
 
 
 
 Guess a number at random
 
 
-https://github.com/BhargaviSiddipeta/Python/blob/master/ICP/ICP_1/randomguess1.PNG
+![https://github.com/BhargaviSiddipeta/Python/blob/master/ICP/ICP_1/randomguess1.PNG]
 
-https://github.com/BhargaviSiddipeta/Python/blob/master/ICP/ICP_1/random2.PNG
+![https://github.com/BhargaviSiddipeta/Python/blob/master/ICP/ICP_1/random2.PNG]
