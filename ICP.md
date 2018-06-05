@@ -6,7 +6,11 @@ Class Id : 34
 
 # ICP 1 
 
-## To get python version
+## Aim: Differences between Python 2 and Python 3
+
+
+
+## Aim: To get python version
 
 ![](https://github.com/BhargaviSiddipeta/Python/blob/master/ICP/ICP_1/verPNG.PNG)
 
