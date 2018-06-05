@@ -6,30 +6,34 @@ Class Id : 34
 
 # ICP 1 
 
-To get python version
+## To get python version
 
 ![](https://github.com/BhargaviSiddipeta/Python/blob/master/ICP/ICP_1/verPNG.PNG)
 
 
-To print name in reverse order
+## To print name in reverse order
 
-
+### Code
 ![](https://github.com/BhargaviSiddipeta/Python/blob/master/ICP/ICP_1/name.PNG)
 
+### Output
 ![](https://github.com/BhargaviSiddipeta/Python/blob/master/ICP/ICP_1/nameresult.PNG)
 
 
-To get remainder and quotient of user input
+## To get remainder and quotient of user input
 
+### Code
 ![](https://github.com/BhargaviSiddipeta/Python/blob/master/ICP/ICP_1/num1.PNG)
 
+### Output
 ![](https://github.com/BhargaviSiddipeta/Python/blob/master/ICP/ICP_1/num2.PNG)
 
 
 
-Guess a number at random
+## Guess a number at random
 
-
+### Code
 ![](https://github.com/BhargaviSiddipeta/Python/blob/master/ICP/ICP_1/randomguess1.PNG)
 
+### Output
 ![](https://github.com/BhargaviSiddipeta/Python/blob/master/ICP/ICP_1/random2.PNG)
