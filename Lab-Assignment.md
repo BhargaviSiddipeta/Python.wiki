@@ -1,5 +1,9 @@
 Welcome to Lab Assignment
 
+
+Name : Bhargavi Reddy Siddipeta
+Class Id: 32
+
 # Assignment 1
 
 # Goal: To get familiar with String formatting, classes and numpy and use them in writing Python code and achieve the objective
