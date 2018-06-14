@@ -45,6 +45,8 @@ Code sample:
 
 ### To print all the triplets in the list which gives sum of 0
 
+Code sample: 
+
 ![](https://github.com/BhargaviSiddipeta/Python/blob/master/LAB/Lab_1/Documentation/3_1.PNG)
 
 ### Output
@@ -57,6 +59,7 @@ Code sample:
 
 Firstly check if a student enrolled in Python is in Web App class, if yes print his name.
 Next check if the student enrolled in Python is not present in Web App and print his name. Also check if he is enrolled in Wen and not in Python
+Code sample: 
 
 ![](https://gi,thub.com/BhargaviSiddipeta/Python/blob/master/LAB/Lab_1/Documentation/4_1.PNG)
 
@@ -67,6 +70,8 @@ Next check if the student enrolled in Python is not present in Web App and print
 ## Requirement 5
 
 ### Python program which displays the Airline and Hotel booking id of a user for a departure date
+
+Code sample:
 
 ![](https://github.com/BhargaviSiddipeta/Python/blob/master/LAB/Lab_1/Documentation/5_1.PNG)
 
@@ -79,6 +84,8 @@ Next check if the student enrolled in Python is not present in Web App and print
 
 ### To print the frequently occured number in a list
 Here, a set of 15 random integers are generated and bincount().argmax() under numpy library is used to print out the number with maximum occurences
+
+Code sample:
 
 ![](https://github.com/BhargaviSiddipeta/Python/blob/master/LAB/Lab_1/Documentation/6_1.PNG)
 
