@@ -62,7 +62,8 @@ Next check if the student enrolled in Python is not present in Web App and print
 
 Code sample: 
 
-![](https://gi,thub.com/BhargaviSiddipeta/Python/blob/master/LAB/Lab_1/Documentation/4_1.PNG)
+
+![](https://gitthub.com/BhargaviSiddipeta/Python/blob/master/LAB/Lab_1/Documentation/4_1.PNG)
 
 ### Output
 
