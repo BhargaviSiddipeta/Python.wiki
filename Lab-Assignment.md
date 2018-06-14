@@ -1,4 +1,4 @@
-Welcome to Lab Assignment
+# Welcome to Lab Assignment Wiki!!!
 
 
 Name : Bhargavi Reddy Siddipeta
@@ -56,7 +56,7 @@ Code sample:
 Firstly check if a student enrolled in Python is in Web App class, if yes print his name.
 Next check if the student enrolled in Python is not present in Web App and print his name. Also check if he is enrolled in Wen and not in Python
 
-![](https://github.com/BhargaviSiddipeta/Python/blob/master/LAB/Lab_1/Documentation/4_1.PNG)
+![](https://gi,thub.com/BhargaviSiddipeta/Python/blob/master/LAB/Lab_1/Documentation/4_1.PNG)
 
 ### Output
 
@@ -83,6 +83,9 @@ Here, a set of 15 random integers are generated and bincount().argmax() under nu
 ### Output
  
 ![](https://github.com/BhargaviSiddipeta/Python/blob/master/LAB/Lab_1/Documentation/6_2.PNG)
+
+
+<a href="https://github.com/BhargaviSiddipeta/Python/tree/master/LAB/Lab_1/Source/Lab1_python">Source Code</a>
 
 
 
