@@ -1,10 +1,15 @@
 # Welcome to Lab Assignment Wiki!!!
 
-
+Team : 8
 Name : Bhargavi Reddy Siddipeta
 
 
 Class Id: 32
+
+Name : Sandeep
+
+
+Class Id : 22
 
 # Assignment 1
 
