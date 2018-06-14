@@ -59,6 +59,7 @@ Code sample:
 
 Firstly check if a student enrolled in Python is in Web App class, if yes print his name.
 Next check if the student enrolled in Python is not present in Web App and print his name. Also check if he is enrolled in Wen and not in Python
+
 Code sample: 
 
 ![](https://gi,thub.com/BhargaviSiddipeta/Python/blob/master/LAB/Lab_1/Documentation/4_1.PNG)
