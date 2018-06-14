@@ -1,1 +1,68 @@
-xxx
+Welcome to Lab Assignment
+
+# Assignment 1
+
+# Goal: To get familiar with String formatting, classes and numpy and use them in writing Python code and achieve the objective
+
+## Requirement 1
+### To validate the password entered by the user. To check if the password has atleast one upper case, one lower case, a symbol, one number and the length of the password is between 6 and 16 char.
+
+Firstly, we need to check if the password satisfies the password length requirement (used the len() for this). Next check if it has at least one symbol if the condition satisfies check if it has at least one lower case letter, one upper-case and at least one integer/number else prompt the user with appropriate error message at each failed condition and allow the user to enter the password again this can be achieved using a while loop. Loop till all the conditions in IF statement is satisfied. On success, prompt the user that the password has been saved.
+
+The code sample is,
+
+
+### Output is:
+
+
+
+
+## Requirement 2
+
+To perform string formatting to get the middle word of a sentence, longest word and to reverse the sentence entered by the user.
+
+Read the input from the user. Split each word using the split function and save the result into a list, which makes it easier to work with each word.
+To get the middle word of the sentence, get the length of the list, if its even number print the elements that are at (list length)/2 and(list length/2)+1 position. If the length is an odd number just print the middle element.
+Longest word in the sentence: Append the length of each word in one list to another list. Next get the index of highest number of the second list, and print the element present at that index from the first list.
+Reverse sentence : As the last character in a string has an index of -1. If we use it as follows to reverse the entire sentence
+
+Code sample:
+
+### Output:
+
+
+## Requirement 3
+
+### To print all the triplets in the list which gives sum of 0
+
+
+### Output
+
+
+## Requirement 4
+
+### To print the list of students enrolled in both Python, Web Application courses and who are not common in both.
+
+Firstly check if a student enrolled in Python is in Web App class, if yes print his name.
+Next check if the student enrolled in Python is not present in Web App and print his name. Also check if he is enrolled in Wen and not in Python
+
+### Output
+
+
+## Requirement 5
+
+### Python program which displays the Airline and Hotel booking id of a user for a departure date
+
+### Output
+
+### Requirement 6
+
+### To print the frequently occured number in a list
+Here, a set of 15 random integers are generated and bincount().argmax() under numpy library is used to print out the number with maximum occurences
+
+### Output
+ 
+
+
+
+
