@@ -11,10 +11,11 @@ Firstly, we need to check if the password satisfies the password length requirem
 
 The code sample is,
 
+![](https://github.com/BhargaviSiddipeta/Python/blob/master/LAB/Lab_1/Documentation/1_1.PNG)
 
 ### Output is:
 
-
+![](https://github.com/BhargaviSiddipeta/Python/blob/master/LAB/Lab_1/Documentation/1_2.PNG)
 
 
 ## Requirement 2
@@ -28,16 +29,21 @@ Reverse sentence : As the last character in a string has an index of -1. If we u
 
 Code sample:
 
+![](https://github.com/BhargaviSiddipeta/Python/blob/master/LAB/Lab_1/Documentation/2_1.PNG)
+
 ### Output:
 
+![](https://github.com/BhargaviSiddipeta/Python/blob/master/LAB/Lab_1/Documentation/2_2.PNG)
 
 ## Requirement 3
 
 ### To print all the triplets in the list which gives sum of 0
 
+![](https://github.com/BhargaviSiddipeta/Python/blob/master/LAB/Lab_1/Documentation/3_1.PNG)
 
 ### Output
 
+![](https://github.com/BhargaviSiddipeta/Python/blob/master/LAB/Lab_1/Documentation/3_2.PNG)
 
 ## Requirement 4
 
@@ -46,22 +52,33 @@ Code sample:
 Firstly check if a student enrolled in Python is in Web App class, if yes print his name.
 Next check if the student enrolled in Python is not present in Web App and print his name. Also check if he is enrolled in Wen and not in Python
 
+![](https://github.com/BhargaviSiddipeta/Python/blob/master/LAB/Lab_1/Documentation/4_1.PNG)
+
 ### Output
 
+![](https://github.com/BhargaviSiddipeta/Python/blob/master/LAB/Lab_1/Documentation/4_2.PNG)
 
 ## Requirement 5
 
 ### Python program which displays the Airline and Hotel booking id of a user for a departure date
 
+![](https://github.com/BhargaviSiddipeta/Python/blob/master/LAB/Lab_1/Documentation/5_1.PNG)
+
+![](https://github.com/BhargaviSiddipeta/Python/blob/master/LAB/Lab_1/Documentation/5_2.PNG)
+
 ### Output
+![](https://github.com/BhargaviSiddipeta/Python/blob/master/LAB/Lab_1/Documentation/5_3.PNG)
 
 ### Requirement 6
 
 ### To print the frequently occured number in a list
 Here, a set of 15 random integers are generated and bincount().argmax() under numpy library is used to print out the number with maximum occurences
 
+![](https://github.com/BhargaviSiddipeta/Python/blob/master/LAB/Lab_1/Documentation/6_1.PNG)
+
 ### Output
  
+![](https://github.com/BhargaviSiddipeta/Python/blob/master/LAB/Lab_1/Documentation/6_2.PNG)
 
 
 
