@@ -44,7 +44,6 @@ In logistic regression analysis, dependent variable should be dichotomous and it
 ![](https://github.com/BhargaviSiddipeta/Python/blob/master/LAB/Lab_2/Documentation/1.PNG)
 
 
-![](https://github.com/BhargaviSiddipeta/Python/blob/master/LAB/Lab_2/Documentation/12.PNG)
 
 
 ![](https://raw.githubusercontent.com/BhargaviSiddipeta/Python/master/LAB/Lab_2/Documentation/8.PNG)
@@ -89,6 +88,8 @@ Write a program Take an Inputfile. Use the simple approach below to summarize a 
 ![](https://github.com/BhargaviSiddipeta/Python/blob/master/LAB/Lab_2/Documentation/9.PNG)
 
 ![](https://github.com/BhargaviSiddipeta/Python/blob/master/LAB/Lab_2/Documentation/11.PNG)
+
+![](https://github.com/BhargaviSiddipeta/Python/blob/master/LAB/Lab_2/Documentation/12.PNG)
 
 
 Task 4
