@@ -43,6 +43,8 @@ In logistic regression analysis, dependent variable should be dichotomous and it
 
 ![](https://github.com/BhargaviSiddipeta/Python/blob/master/LAB/Lab_2/Documentation/1.PNG)
 
+![](https://github.com/BhargaviSiddipeta/Python/blob/master/LAB/Lab_2/Documentation/2.PNG)
+
 
 
 
@@ -67,7 +69,7 @@ Implement Support Vector Machineclassification,
 
 ## OUTPUT:
 
-![](https://github.com/BhargaviSiddipeta/Python/blob/master/LAB/Lab_2/Documentation/2.PNG)
+
 
 Task 3
 
