@@ -57,7 +57,14 @@ Implement Support Vector Machineclassification,
 
 7)Report your view how can you increase the accuracy and which kernel is the best for your dataset and why
 
+Task 3
 
+Write a program Take an Inputfile. Use the simple approach below to summarize a text file:-Read the file-Using Lemmatization, apply lemmatization on the words-Apply the bigram on the text-Calculate the word frequency (bi-gram frequency) of the words(bi-grams)-Choose top fivebi-gramsthat has been repeated most-Go through the original text that you had in the file-Find all the sentences with those most repeated bi-grams-Extract those sentences and concatenate
+
+
+Task 4
+
+Report your views on the k nearest neighbor algorithm when we change the K how it will affect the accuracy. Provide a good justification about the changes of the accuracy when we change the amount of K.For example: compare the accuracy when K=1 and K is a big number like 50, why the accuracy will change
 
 
 
