@@ -13,6 +13,38 @@ Name : Sandeep
 
 Class Id : 22
 
+# Assignment 2:
+
+The following assignment focus on to make one familiar with python machine learning.
+
+Configuration
+
+JetBrains PyCharm and Python 3.6.4
+
+Task 1
+
+Pick any dataset from the dataset sheet and make one prediction model using your imagination with Linear Discriminant Analysis*.
+
+Some examples are:
+
+a.In the report provide convincible explanations about the difference of logisticregression and Linear Discriminant Analysis.
+
+b.You can also pick dataset of your own.
+
+a. Explanations:
+
+Both of the analysis method used when dependent variable is a categorical variable.
+
+Discriminant Analysis can be applied to the situation when dependent variable had two or more category/groups and these categories/groups should be mutually exclusive. For example: We can predict people will vote for NDA or UPA on the basis of array of predictors like Age,Caste,Gender,Education etc. Essentially LDA is optimal (and often markedly more efficient) if the predictors are multivariate Gaussian.
+
+In logistic regression analysis, dependent variable should be dichotomous and its probability or odds will be modeled based on the combination of predictors. It makes weaker assumptions about the predictors and is in this sense semi-parametric. It also performs better when class probabilities are skewed.
+
+
+
+
+
+
+
 # Assignment 1
 
 # Goal: To get familiar with String formatting, classes and numpy and use them in writing Python code and achieve the objective
