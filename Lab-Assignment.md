@@ -39,6 +39,24 @@ Discriminant Analysis can be applied to the situation when dependent variable ha
 
 In logistic regression analysis, dependent variable should be dichotomous and its probability or odds will be modeled based on the combination of predictors. It makes weaker assumptions about the predictors and is in this sense semi-parametric. It also performs better when class probabilities are skewed.
 
+Task 2
+
+Implement Support Vector Machineclassification,
+
+1)Choose one of the dataset using the datasets features in the scikit-learn
+
+2)Load the dataset
+
+3)According to your dataset, split the data to 20% testing data, 80% training data(you can also use any other number)
+
+4)Apply SVC with Linear kernel
+
+5)Apply SVC with RBF kernel
+
+6)Report the accuracy of the model on both models separately and report their differences if there is
+
+7)Report your view how can you increase the accuracy and which kernel is the best for your dataset and why
+
 
 
 
