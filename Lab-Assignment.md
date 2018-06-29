@@ -39,6 +39,15 @@ Discriminant Analysis can be applied to the situation when dependent variable ha
 
 In logistic regression analysis, dependent variable should be dichotomous and its probability or odds will be modeled based on the combination of predictors. It makes weaker assumptions about the predictors and is in this sense semi-parametric. It also performs better when class probabilities are skewed.
 
+## OUTPUT:
+
+![](https://github.com/BhargaviSiddipeta/Python/blob/master/LAB/Lab_2/Documentation/1.PNG)
+
+![](https://github.com/BhargaviSiddipeta/Python/blob/master/LAB/Lab_2/Documentation/11.PNG)
+
+![](https://github.com/BhargaviSiddipeta/Python/blob/master/LAB/Lab_2/Documentation/12.PNG)
+
+
 Task 2
 
 Implement Support Vector Machineclassification,
@@ -57,9 +66,27 @@ Implement Support Vector Machineclassification,
 
 7)Report your view how can you increase the accuracy and which kernel is the best for your dataset and why
 
+## OUTPUT:
+
+![](https://github.com/BhargaviSiddipeta/Python/blob/master/LAB/Lab_2/Documentation/2.PNG)
+
 Task 3
 
 Write a program Take an Inputfile. Use the simple approach below to summarize a text file:-Read the file-Using Lemmatization, apply lemmatization on the words-Apply the bigram on the text-Calculate the word frequency (bi-gram frequency) of the words(bi-grams)-Choose top fivebi-gramsthat has been repeated most-Go through the original text that you had in the file-Find all the sentences with those most repeated bi-grams-Extract those sentences and concatenate
+
+![](https://github.com/BhargaviSiddipeta/Python/blob/master/LAB/Lab_2/Documentation/3.PNG)
+
+![](https://github.com/BhargaviSiddipeta/Python/blob/master/LAB/Lab_2/Documentation/3_1.PNG)
+
+![](https://github.com/BhargaviSiddipeta/Python/blob/master/LAB/Lab_2/Documentation/4.PNG)
+
+![](https://github.com/BhargaviSiddipeta/Python/blob/master/LAB/Lab_2/Documentation/5.PNG)
+
+![](https://github.com/BhargaviSiddipeta/Python/blob/master/LAB/Lab_2/Documentation/7.PNG)
+
+![](https://github.com/BhargaviSiddipeta/Python/blob/master/LAB/Lab_2/Documentation/8.PNG)
+
+![](https://github.com/BhargaviSiddipeta/Python/blob/master/LAB/Lab_2/Documentation/9.PNG)
 
 
 Task 4
