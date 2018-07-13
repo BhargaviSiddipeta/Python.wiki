@@ -25,6 +25,7 @@ To Implement the Logistic regression on a new data set and compare result by cha
 Used Breast cancer dataset in this case
 
 ### Code snippet:
+![](https://github.com/BhargaviSiddipeta/Python/blob/master/LAB/Lab_3/Documentation/code.PNG)
 
 ![](https://github.com/BhargaviSiddipeta/Python/blob/master/LAB/Lab_3/Documentation/2_3.png)
 
@@ -34,7 +35,7 @@ Used Breast cancer dataset in this case
 
 ### TensorBoard:
 
-![](https://github.com/BhargaviSiddipeta/Python/blob/master/LAB/Lab_3/Documentation/2_2.png)
+![](https://github.com/BhargaviSiddipeta/Python/blob/master/LAB/Lab_3/Documentation/2_2.PNG)
 
 ### Observations:
 
