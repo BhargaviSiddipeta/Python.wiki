@@ -13,6 +13,65 @@ Name : Sandeep
 
 Class Id : 22
 
+# Assignment 3:
+
+<a href="https://github.com/BhargaviSiddipeta/Python/blob/master/LAB/Lab_3"> Source Code</a>
+
+
+## Task 1:
+
+To Implement the Logistic regression on a new data set and compare result by changing hyper parameters.
+
+Used Breast cancer dataset in this case
+
+### Code snippet:
+
+![](https://github.com/BhargaviSiddipeta/Python/blob/master/LAB/Lab_3/Documentation/2_3.png)
+
+### Accuracy:
+
+![](https://github.com/BhargaviSiddipeta/Python/blob/master/LAB/Lab_3/Documentation/2_1.png)
+
+### TensorBoard:
+
+![](https://github.com/BhargaviSiddipeta/Python/blob/master/LAB/Lab_3/Documentation/2_2.png)
+
+### Observations:
+
+
+![](https://github.com/BhargaviSiddipeta/Python/blob/master/LAB/Lab_3/Documentation/obs1.PNG)
+
+It is evident that the optimized case is for 
+
+RMSOptimizer for learning rate=0.001
+
+## Task 2:
+
+
+To Implement the Word Embeddings on a new data set and compare result by changing hyper parameters.
+
+### Code snippet:
+
+![](https://github.com/BhargaviSiddipeta/Python/blob/master/LAB/Lab_3/Documentation/code.PNG)
+
+### Loss:
+
+![]()
+
+### Output:
+
+![](https://github.com/BhargaviSiddipeta/Python/blob/master/LAB/Lab_3/Documentation/tensor.PNG)
+
+### TensorBoard:
+
+![](https://github.com/BhargaviSiddipeta/Python/blob/master/LAB/Lab_3/Documentation/tensor.PNG)
+
+### Observations:
+
+![](https://github.com/BhargaviSiddipeta/Python/blob/master/LAB/Lab_3/Documentation/obs2.PNG)
+
+
+
 # Assignment 2:
 
 
