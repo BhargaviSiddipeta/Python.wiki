@@ -57,11 +57,11 @@ To Implement the Word Embeddings on a new data set and compare result by changin
 
 ### Loss:
 
-![]()
+![](https://github.com/BhargaviSiddipeta/Python/blob/master/LAB/Lab_3/Documentation/2.png)
 
 ### Output:
 
-![](https://github.com/BhargaviSiddipeta/Python/blob/master/LAB/Lab_3/Documentation/tensor.PNG)
+![](https://github.com/BhargaviSiddipeta/Python/blob/master/LAB/Lab_3/Documentation/3.PNG)
 
 ### TensorBoard:
 
