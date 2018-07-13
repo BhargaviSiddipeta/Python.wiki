@@ -74,7 +74,7 @@ To Implement the Word Embeddings on a new data set and compare result by changin
 
 From above observations we can see that AdamOptimizer for step size 10 and learning rate =0.001 gives minimum loss
 
-<a href=": https://youtu.be/YQfP9Jki_Ps">Video</a>
+<a href="https://youtu.be/YQfP9Jki_Ps">Video</a>
 
 # Assignment 2:
 
